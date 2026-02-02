@@ -1,0 +1,13 @@
+https://en.wikipedia.org/wiki/Rejection_sampling
+
+https://bookdown.org/rdpeng/advstatcomp/rejection-sampling.html
+
+Wolfgang Hörmann and Gerhard Derflinger "Rejection-inversion to generate
+variates from monotone discrete distributions", ACM Transactions on Modeling
+and Computer Simulation (TOMACS) 6.3 (1996): 169-184.
+https://research.wu.ac.at/ws/portalfiles/portal/19844727/document.pdf
+https://github.com/apache/commons-rng/blob/master/commons-rng-sampling/src/main/java/org/apache/commons/rng/sampling/distribution/RejectionInversionZipfSampler.java
+
+chapters 2 and 3 in book "Automatic Nonuniform Random Variate Generation
+(Statistics and Computing)" by Wolfgang Hörmann, Josef Leydold, Gerhard
+Derflinger
